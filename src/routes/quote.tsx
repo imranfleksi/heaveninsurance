@@ -14,13 +14,17 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 
-type QuoteSearch = { zip?: string; product?: "auto" | "renters" };
+type QuoteSearch = { zip: string | undefined; product: "auto" | "renters" | undefined };
 
 export const Route = createFileRoute("/quote")({
-  validateSearch: (search: Record<string, unknown>): QuoteSearch => ({
-    zip: typeof search.zip === "string" ? search.zip.replace(/\D/g, "").slice(0, 5) : undefined,
-    product: search.product === "renters" ? "renters" : search.product === "auto" ? "auto" : undefined,
-  }),
+  validateSearch: (search: Record<string, unknown>): QuoteSearch => {
+    const rawZip = search["zip"];
+    const rawProduct = search["product"];
+    return {
+      zip: typeof rawZip === "string" ? rawZip.replace(/\D/g, "").slice(0, 5) : undefined,
+      product: rawProduct === "renters" ? "renters" : rawProduct === "auto" ? "auto" : undefined,
+    };
+  },
   head: () => ({
     meta: [
       { title: "Free Insurance Quote | Auto & Renters | Summit Shield Insurance" },

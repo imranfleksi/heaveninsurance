@@ -146,3 +146,13 @@
 @utility shadow-float {
   box-shadow: var(--shadow-float);
 }
+
+@keyframes loading-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+

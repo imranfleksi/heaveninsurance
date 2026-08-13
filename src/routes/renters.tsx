@@ -13,7 +13,7 @@ import rentersImg from "@/assets/renters.jpg";
 export const Route = createFileRoute("/renters")({
   head: () => ({
     meta: [
-      { title: "Renters Insurance Quotes by ZIP Code | Summit Shield Insurance" },
+      { title: "Renters Insurance Quotes by ZIP Code | Heaven Insurance Solutions" },
       {
         name: "description",
         content:

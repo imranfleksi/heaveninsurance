@@ -7,8 +7,8 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-4">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2">
-            <ShieldCheck className="h-6 w-6" aria-hidden="true" />
-            <span className="font-display text-lg font-bold">Summit Shield Insurance</span>
+            <ShieldCheck className="h-6 w-6 text-primary" aria-hidden="true" />
+            <span className="font-display text-lg font-bold">Heaven Insurance Solutions</span>
           </div>
           <p className="mt-3 max-w-sm text-sm text-navy-foreground/75">
             An independent insurance agency helping drivers and renters find dependable coverage at
@@ -66,9 +66,9 @@ export function SiteFooter() {
 
       <div className="border-t border-navy-foreground/15 px-4 py-6">
         <p className="mx-auto max-w-6xl text-xs text-navy-foreground/60">
-          © {new Date().getFullYear()} Summit Shield Insurance Agency. Quotes are estimates and are
-          not a contract or a binder of insurance. Coverage, discounts and availability vary by state
-          and are subject to underwriting review.
+          © {new Date().getFullYear()} Heaven Insurance Solutions. Quotes are estimates and are not
+          a contract or a binder of insurance. Coverage, discounts and availability vary by state and
+          are subject to underwriting review.
         </p>
       </div>
     </footer>

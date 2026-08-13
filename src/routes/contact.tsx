@@ -6,13 +6,13 @@ import { ZipQuoteForm } from "@/components/site/ZipQuoteForm";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Our Insurance Agents | Summit Shield Insurance" },
+      { title: "Contact Our Insurance Agents | Heaven Insurance Solutions" },
       {
         name: "description",
         content:
-          "Call, email or visit Summit Shield Insurance in Springfield, IL. Licensed agents available Monday through Friday for auto and renters coverage.",
+          "Call, email or visit Heaven Insurance Solutions in Springfield, IL. Licensed agents available Monday through Friday for auto and renters coverage.",
       },
-      { property: "og:title", content: "Contact Summit Shield Insurance" },
+      { property: "og:title", content: "Contact Heaven Insurance Solutions" },
       {
         property: "og:description",
         content: "Talk to a licensed local agent about auto and renters insurance coverage.",
@@ -35,7 +35,7 @@ function ContactPage() {
         <div className="space-y-6">
           {[
             { icon: Phone, title: "Phone", body: "(800) 555-0142", href: "tel:+18005550142" },
-            { icon: Mail, title: "Email", body: "quotes@summitshield.example", href: "mailto:quotes@summitshield.example" },
+            { icon: Mail, title: "Email", body: "quotes@heaveninsurance.example", href: "mailto:quotes@heaveninsurance.example" },
             { icon: MapPin, title: "Office", body: "1420 Cedar Avenue, Suite 210, Springfield, IL 62704" },
             { icon: Clock, title: "Hours", body: "Monday–Friday, 8am–6pm CT · Claims reporting 24/7" },
           ].map((item) => (

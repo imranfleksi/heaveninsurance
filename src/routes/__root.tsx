@@ -79,14 +79,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Summit Shield Insurance Agency | Auto & Renters Quotes" },
+      { title: "Heaven Insurance Solutions | Auto & Renters Quotes" },
       {
         name: "description",
         content:
           "Independent insurance agency offering free auto and renters insurance quotes by ZIP code.",
       },
-      { name: "author", content: "Summit Shield Insurance Agency" },
-      { property: "og:title", content: "Summit Shield Insurance Agency" },
+      { name: "author", content: "Heaven Insurance Solutions" },
+      { property: "og:title", content: "Heaven Insurance Solutions" },
       {
         property: "og:description",
         content: "Free auto and renters insurance quotes by ZIP code from licensed local agents.",

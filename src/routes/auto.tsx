@@ -13,7 +13,7 @@ import autoImg from "@/assets/auto.jpg";
 export const Route = createFileRoute("/auto")({
   head: () => ({
     meta: [
-      { title: "Auto Insurance Quotes by ZIP Code | Summit Shield Insurance" },
+      { title: "Auto Insurance Quotes by ZIP Code | Heaven Insurance Solutions" },
       {
         name: "description",
         content:

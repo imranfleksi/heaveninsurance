@@ -1,6 +1,6 @@
 import { useNavigate } from "@tanstack/react-router";
-import { MapPin } from "lucide-react";
-import { useState } from "react";
+import { Loader2, MapPin } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 
@@ -14,16 +14,25 @@ export function ZipQuoteForm({ product = "auto", label, variant = "light" }: Pro
   const navigate = useNavigate();
   const [zip, setZip] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [pending, setPending] = useState(false);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
 
   function onSubmit(event: React.FormEvent) {
     event.preventDefault();
+    if (pending) return;
     if (!/^\d{5}$/.test(zip)) {
       setError("Please enter a valid 5-digit ZIP code.");
       return;
     }
     setError(null);
-    navigate({ to: "/quote", search: { zip, product } });
+    setPending(true);
+    timer.current = setTimeout(() => {
+      navigate({ to: "/quote", search: { zip, product } });
+    }, 900);
   }
+
 
   return (
     <form onSubmit={onSubmit} className="w-full">

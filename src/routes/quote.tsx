@@ -20,7 +20,7 @@ export const Route = createFileRoute("/quote")({
   },
   head: () => ({
     meta: [
-      { title: "Free Insurance Quote | Auto & Renters | Summit Shield Insurance" },
+      { title: "Free Insurance Quote | Auto & Renters | Heaven Insurance Solutions" },
       {
         name: "description",
         content:

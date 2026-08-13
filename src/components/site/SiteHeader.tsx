@@ -17,12 +17,12 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-card/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4">
-        <Link to="/" className="flex items-center gap-2" aria-label="Summit Shield Insurance home">
-          <span className="flex h-9 w-9 items-center justify-center rounded-md bg-navy">
-            <ShieldCheck className="h-5 w-5 text-navy-foreground" aria-hidden="true" />
+        <Link to="/" className="flex items-center gap-2" aria-label="Heaven Insurance Solutions home">
+          <span className="flex h-9 w-9 items-center justify-center rounded-md bg-primary">
+            <ShieldCheck className="h-5 w-5 text-primary-foreground" aria-hidden="true" />
           </span>
           <span className="font-display text-lg font-bold tracking-tight">
-            Summit Shield <span className="text-primary">Insurance</span>
+            Heaven <span className="text-primary">Insurance</span> Solutions
           </span>
         </Link>
 
@@ -42,7 +42,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-2">
           <a
             href="tel:+18005550142"
-            className="hidden items-center gap-2 text-sm font-semibold text-navy lg:flex"
+            className="hidden items-center gap-2 text-sm font-semibold text-foreground lg:flex"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />
             (800) 555-0142

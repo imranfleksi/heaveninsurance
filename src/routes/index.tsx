@@ -10,13 +10,13 @@ import rentersImg from "@/assets/renters.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Summit Shield Insurance | Free Auto & Renters Quotes by ZIP" },
+      { title: "Heaven Insurance Solutions | Free Auto & Renters Quotes by ZIP" },
       {
         name: "description",
         content:
           "Enter your ZIP code for a free auto and renters insurance quote. Local licensed agents, multi-policy discounts, and coverage that fits your budget.",
       },
-      { property: "og:title", content: "Summit Shield Insurance | Free Auto & Renters Quotes" },
+      { property: "og:title", content: "Heaven Insurance Solutions | Free Auto & Renters Quotes" },
       {
         property: "og:description",
         content:

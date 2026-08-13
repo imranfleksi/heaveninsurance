@@ -15,12 +15,12 @@ export function SiteFooter() {
             a price that fits. Licensed and locally owned.
           </p>
           <p className="mt-4 text-sm text-navy-foreground/75">
-            1420 Cedar Avenue, Suite 210
+            2710 Grants Lake Blvd
             <br />
-            Springfield, IL 62704
+            Sugar Land, TX 77479
             <br />
-            <a href="tel:+18005550142" className="font-semibold hover:underline">
-              (800) 555-0142
+            <a href="tel:+13464267637" className="font-semibold hover:underline">
+              (346) 426-7637
             </a>
           </p>
         </div>
@@ -55,7 +55,7 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
-              <a href="tel:+18005550142" className="hover:underline">
+              <a href="tel:+13464267637" className="hover:underline">
                 Claims help
               </a>
             </li>

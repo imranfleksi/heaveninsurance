@@ -41,11 +41,11 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2">
           <a
-            href="tel:+18005550142"
+            href="tel:+13464267637"
             className="hidden items-center gap-2 text-sm font-semibold text-foreground lg:flex"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />
-            (800) 555-0142
+            (346) 426-7637
           </a>
           <Button asChild size="sm" className="hidden sm:inline-flex">
             <Link to="/quote">Free quote</Link>

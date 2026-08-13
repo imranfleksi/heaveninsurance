@@ -10,7 +10,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Call, email or visit Heaven Insurance Solutions in Springfield, IL. Licensed agents available Monday through Friday for auto and renters coverage.",
+          "Call, email or visit Heaven Insurance Solutions in Sugar Land, TX. Licensed agents available Monday through Friday for auto and renters coverage.",
       },
       { property: "og:title", content: "Contact Heaven Insurance Solutions" },
       {
@@ -34,9 +34,9 @@ function ContactPage() {
       <div className="mt-12 grid gap-10 md:grid-cols-2">
         <div className="space-y-6">
           {[
-            { icon: Phone, title: "Phone", body: "(800) 555-0142", href: "tel:+18005550142" },
+            { icon: Phone, title: "Phone", body: "(346) 426-7637", href: "tel:+13464267637" },
             { icon: Mail, title: "Email", body: "quotes@heaveninsurance.example", href: "mailto:quotes@heaveninsurance.example" },
-            { icon: MapPin, title: "Office", body: "1420 Cedar Avenue, Suite 210, Springfield, IL 62704" },
+            { icon: MapPin, title: "Office", body: "2710 Grants Lake Blvd, Sugar Land, TX 77479" },
             { icon: Clock, title: "Hours", body: "Monday–Friday, 8am–6pm CT · Claims reporting 24/7" },
           ].map((item) => (
             <div key={item.title} className="flex gap-4 rounded-xl border border-border bg-card p-5 shadow-card">

@@ -1,11 +1,22 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { CheckCircle2, MapPin } from "lucide-react";
+import {
+  BadgeCheck,
+  Car,
+  CheckCircle2,
+  Clock,
+  Home,
+  Loader2,
+  Lock,
+  MapPin,
+  Phone,
+  Sparkles,
+} from "lucide-react";
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
-import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+
 
 type QuoteSearch = { zip?: string | undefined; product?: "auto" | "renters" | undefined };
 

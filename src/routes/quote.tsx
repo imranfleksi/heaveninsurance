@@ -14,7 +14,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 
-type QuoteSearch = { zip: string | undefined; product: "auto" | "renters" | undefined };
+type QuoteSearch = { zip?: string | undefined; product?: "auto" | "renters" | undefined };
 
 export const Route = createFileRoute("/quote")({
   validateSearch: (search: Record<string, unknown>): QuoteSearch => {

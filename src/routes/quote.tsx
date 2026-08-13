@@ -6,13 +6,6 @@ import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
 
 type QuoteSearch = { zip?: string | undefined; product?: "auto" | "renters" | undefined };
 
@@ -129,16 +122,16 @@ function QuotePage() {
           </div>
           <div>
             <Label htmlFor="housing">Current coverage</Label>
-            <Select defaultValue="insured">
-              <SelectTrigger id="housing" className="mt-2">
-                <SelectValue placeholder="Select" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="insured">I have insurance now</SelectItem>
-                <SelectItem value="lapsed">My coverage lapsed</SelectItem>
-                <SelectItem value="new">First-time buyer</SelectItem>
-              </SelectContent>
-            </Select>
+            <select
+              id="housing"
+              name="currentCoverage"
+              defaultValue="insured"
+              className="mt-2 h-9 w-full rounded-md border border-input bg-card px-3 text-sm text-card-foreground outline-none focus:border-primary focus:ring-2 focus:ring-ring/40"
+            >
+              <option value="insured">I have insurance now</option>
+              <option value="lapsed">My coverage lapsed</option>
+              <option value="new">First-time buyer</option>
+            </select>
           </div>
         </div>
 
@@ -204,16 +197,16 @@ function QuotePage() {
           </div>
           <div>
             <Label htmlFor="contactTime">Best time to reach you</Label>
-            <Select defaultValue="morning">
-              <SelectTrigger id="contactTime" className="mt-2">
-                <SelectValue placeholder="Select" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="morning">Morning</SelectItem>
-                <SelectItem value="afternoon">Afternoon</SelectItem>
-                <SelectItem value="evening">Evening</SelectItem>
-              </SelectContent>
-            </Select>
+            <select
+              id="contactTime"
+              name="contactTime"
+              defaultValue="morning"
+              className="mt-2 h-9 w-full rounded-md border border-input bg-card px-3 text-sm text-card-foreground outline-none focus:border-primary focus:ring-2 focus:ring-ring/40"
+            >
+              <option value="morning">Morning</option>
+              <option value="afternoon">Afternoon</option>
+              <option value="evening">Evening</option>
+            </select>
           </div>
         </div>
 

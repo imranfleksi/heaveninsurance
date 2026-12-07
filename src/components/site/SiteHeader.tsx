@@ -22,7 +22,7 @@ export function SiteHeader() {
             <ShieldCheck className="h-5 w-5 text-primary-foreground" aria-hidden="true" />
           </span>
           <span className="font-display text-lg font-bold tracking-tight">
-            Heaven <span className="text-primary">Insurance</span> Solutions
+            Alpha&nbsp;Nationwide&nbsp;Insurance
           </span>
         </Link>
 
